@@ -44,10 +44,10 @@ npx qiita new 記事のファイルのベース名
 
 | ファイル | タイトル | 状態 |
 |---|---|---|
-| `public/spreadsheet-computer.md` | スプレッドシートでコンピュータを作る | 完成稿（公開前。画面の写真とシートのリンクを入れる前）。`ignorePublish: true` |
+| `public/spreadsheet-computer.md` | スプレッドシートでコンピュータを作る | 完成稿（公開前。画面の写真を入れる前）。`ignorePublish: true` |
 
 ### スプレッドシートでコンピュータを作る
 
-- 記事で作ったスプレッドシート：（リンク：公開後に入れる）
-  - x86 の計算機
-  - グローバル変数
+- 記事で作ったスプレッドシート（リンクを知っている人は誰でも閲覧できる。コピーして使う）
+  - x86 の計算機：https://docs.google.com/spreadsheets/d/1U5vdL5szxyq6X6h918DlGCOUa3DfdhW1eOUX639Xs6Y/edit
+  - グローバル変数：https://docs.google.com/spreadsheets/d/1HzaSheOnK-112zw8rrfHi4Rda1wbqND12a3Ui9ESKjU/edit

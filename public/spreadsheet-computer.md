@@ -293,7 +293,7 @@ flowchart LR
 
 ## 5.1 何を作るか、なぜ x86 か
 
-作ったのは、32ビットの x86 風の入門用の計算機です。書き方は NASM（アセンブラの一つ）に合わせました。使い方は、アセンブリ言語でプログラムを書くだけ。すると、スプレッドシートの数式でできたアセンブラが、命令を番号に直します。そして、RAM の数式が、CPU のように1命令ずつ実行します。GAS は使いません。作ったスプレッドシートは、記事の最後で公開します（リンク：公開後に入れる）。
+作ったのは、32ビットの x86 風の入門用の計算機です。書き方は NASM（アセンブラの一つ）に合わせました。使い方は、アセンブリ言語でプログラムを書くだけ。すると、スプレッドシートの数式でできたアセンブラが、命令を番号に直します。そして、RAM の数式が、CPU のように1命令ずつ実行します。GAS は使いません。作ったスプレッドシートは、記事の最後（6.6）で公開しています。
 
 ```mermaid
 flowchart LR
@@ -390,7 +390,7 @@ flowchart TD
 | 3行目 | レジスタ8本（EAX ECX EDX EBX ESP EBP ESI EDI の順） |
 | 4〜67行目 | メモリ（1024バイト。1行に16バイト、64行） |
 
-数式の全文は、公開するスプレッドシートにあります（リンク：公開後に入れる）。
+数式の全文は、公開している[x86 風の計算機のスプレッドシート](https://docs.google.com/spreadsheets/d/1U5vdL5szxyq6X6h918DlGCOUa3DfdhW1eOUX639Xs6Y/edit)にあります。
 
 <details>
 <summary>RAM の数式の最初と最後（読み飛ばしてOK）</summary>
@@ -939,8 +939,8 @@ x86 の計算機の数式は長いので、改行と字下げ、名前付き関�
 
 どちらのファイルも公開します。コピーして使えます。コピーしたファイルでも、設定と名前付き関数、状態が引き継がれ、グローバル変数の試験21項目がすべて通りました。解説はこの記事に載せていて、シートの中にも「使い方」のシートを入れてあります。
 
-- x86 風の計算機：（リンク：公開後に入れる）
-- グローバル変数：（リンク：公開後に入れる）
+- x86 風の計算機：[https://docs.google.com/spreadsheets/d/1U5vdL5szxyq6X6h918DlGCOUa3DfdhW1eOUX639Xs6Y/edit](https://docs.google.com/spreadsheets/d/1U5vdL5szxyq6X6h918DlGCOUa3DfdhW1eOUX639Xs6Y/edit)
+- グローバル変数：[https://docs.google.com/spreadsheets/d/1HzaSheOnK-112zw8rrfHi4Rda1wbqND12a3Ui9ESKjU/edit](https://docs.google.com/spreadsheets/d/1HzaSheOnK-112zw8rrfHi4Rda1wbqND12a3Ui9ESKjU/edit)
 
 # 7. おわりに
 
