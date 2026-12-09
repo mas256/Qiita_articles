@@ -44,7 +44,7 @@ npx qiita new 記事のファイルのベース名
 
 | ファイル | タイトル | 状態 |
 |---|---|---|
-| `public/spreadsheet-computer.md` | スプレッドシートでコンピュータを作る | 執筆中（読んで直す段）。`ignorePublish: true` |
+| `public/spreadsheet-computer.md` | スプレッドシートでコンピュータを作る | 完成稿（公開前。画面の写真とシートのリンクを入れる前）。`ignorePublish: true` |
 
 ### スプレッドシートでコンピュータを作る
 
