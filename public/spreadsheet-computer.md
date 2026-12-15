@@ -1,17 +1,19 @@
 ---
 title: スプレッドシートでコンピュータを作る
 tags:
-  - GoogleSpreadsheet
-  - スプレッドシート
+  - GoogleSpreadSheet
+  - spreadsheet
   - x86
   - アセンブリ言語
   - チューリング完全
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-15T23:57:33+09:00'
+id: 4b7b0e9e01e94891fb80
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 # 0. はじめに
 
