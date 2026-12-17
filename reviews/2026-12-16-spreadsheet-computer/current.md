@@ -5,7 +5,7 @@
 - 保存形式: GitHub（Qiita_articles の作業ブランチ。この文書の作成記録は turing-complete-on-spreadsheet の articles/2026-11-27-qiita-spreadsheet-computer/ にある）
 - 実行形態: サブエージェント
 - 使用文体: articles/2026-11-27-qiita-spreadsheet-computer/meta/author-style.md
-- 現在の段: 詳細レビュー → 改稿（D）
+- 現在の段: 改稿（D）→ 最終チェック（E）
 
 ## 1. 決定事項（承認済）
 - [1] [決定] [全員] [承認済] 入口は C（詳細レビュー）。対象は public/spreadsheet-computer.md（final.md = 04-draft-v8 と本文は同一。front matter のみ違う）
@@ -44,6 +44,8 @@
 - 2026-12-17 [詳細レビュー] 依頼者が200歩・検証用ファイル・次の工程を決めた [13]〜[15]。05-review.md を承認済みにした
 - 2026-12-17 [改稿] public/spreadsheet-computer.md を写して 04-draft-v9.md を作り、改稿の担当に渡す（前半 → 後半の順）
 
+- 2026-12-17 [改稿] 前半（構造8・高7・中18・低26）と後半（中59・低39）を直した。改稿の担当から質問9件 → 依頼者に尋ねる。最終チェック（E）を開始
+
 ## 4. 成果物一覧
 - `work/skeleton.md`: 作成済み（本文から抜き出した骨格）
 - `work/collation.md`: 作成済み（照合表）
@@ -52,4 +54,5 @@
 - `work/merged-draft.md`: 作成済み（統合の下書き）
 - `work/ch/check3-live.md`: 作成済み（実機の確認）
 - `05-review.md`: 承認済み
-- `04-draft-v9.md`: 改稿中
+- `04-draft-v9.md`: 改稿済み（最終チェック中）
+- `work/changes-v9.md`: 作成済み（変更記録）
