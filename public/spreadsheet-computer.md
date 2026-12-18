@@ -7,7 +7,7 @@ tags:
   - アセンブリ言語
   - チューリング完全
 private: false
-updated_at: '2026-12-16T10:59:29+09:00'
+updated_at: '2026-12-18T15:01:57+09:00'
 id: 4b7b0e9e01e94891fb80
 organization_url_name: null
 slide: false
