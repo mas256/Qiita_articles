@@ -71,3 +71,8 @@
 - `work/changes-v10.md`: 作成済み
 - `work/verify-v9.md`: 作成済み（最終チェック）
 - `work/changes-v9.md`: 作成済み（変更記録）
+
+## 2026-12-18 main への配置（公開は止めたまま）
+- 依頼者の指示で、v10 を main の public/spreadsheet-computer.md に置いた（bd3edcf）。ignorePublish: true にして、Qiita への反映は止めた。ワークフローの結果は「Nothing to publish」で、Qiita 上の記事は v8 のまま。
+- 例6の画像は images/spreadsheet-computer/gv-ex6-v10.png として足した。公開中の v8 が raw URL で読む gv-ex6.png は変えていない。
+- 公開するとき：ignorePublish を false に戻して main に push する。
