@@ -76,3 +76,6 @@
 - 依頼者の指示で、v10 を main の public/spreadsheet-computer.md に置いた（bd3edcf）。ignorePublish: true にして、Qiita への反映は止めた。ワークフローの結果は「Nothing to publish」で、Qiita 上の記事は v8 のまま。
 - 例6の画像は images/spreadsheet-computer/gv-ex6-v10.png として足した。公開中の v8 が raw URL で読む gv-ex6.png は変えていない。
 - 公開するとき：ignorePublish を false に戻して main に push する。
+
+## 2026-12-18 公開
+- 作者の修正（7bfbab6）を確認し、指摘の反映（f8d9400）のあと、ignorePublish: false にして公開した（c68534e）。qiita-cli のログは「Updated: spreadsheet-computer -> 4b7b0e9e01e94891fb80」。Qiita API で、本文が新しい版（gv-ex6-v10.png を参照、「RAMの状態は」、「作った順」なし）になっていることを確認した。
