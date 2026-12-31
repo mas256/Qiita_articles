@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - ARRAYFORMULA
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -494,4 +494,4 @@ G列は `SUMIF` に、条件として名前の一覧を渡します。H列は `S
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第22回：増えすぎた表を1冊にまとめて、直す場所を1つにする〜
 次回(番外編)：スプレッドシートをもっと上手く使えるようになろう！〜番外編1：合計がぴったりになる組み合わせを、すべて試して探す〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

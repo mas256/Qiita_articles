@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - 高速化
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -704,4 +704,4 @@ A列とD列のように離れた列を使うなら、`FILTER` の範囲を `{A2:
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第20回：何度も書く計算を、自分の関数にする〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第22回：増えすぎた表を1冊にまとめて、直す場所を1つにする〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

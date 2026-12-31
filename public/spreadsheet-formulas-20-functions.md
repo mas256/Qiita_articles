@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - LAMBDA
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -590,4 +590,4 @@ ignorePublish: true
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第19回：長くなった数式を、あとから直せるように書き直す〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第21回：1万行の売上の表を、待たずに入力できるようにする〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
