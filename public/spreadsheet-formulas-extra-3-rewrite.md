@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - 反復計算
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -528,4 +528,4 @@ Lv3と違う所は、2つだけです。
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜番外編2：あみだくじとライフゲームを、数式だけで動かす〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜番外編4：ショートカットで、数式を速く書いて直す〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
