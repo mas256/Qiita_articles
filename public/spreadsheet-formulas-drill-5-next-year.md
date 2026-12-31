@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - 演習問題
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -512,4 +512,4 @@ ignorePublish: true
 前回(本編)：スプレッドシートをもっと上手く使えるようになろう！〜第23回：何もないところから、1週間の買い物リストを作る〜
 次回(演習)：スプレッドシートをもっと上手く使えるようになろう！〜演習編6：経費精算を、空のシートから作る〜
 次回(番外編)：スプレッドシートをもっと上手く使えるようになろう！〜番外編1：合計がぴったりになる組み合わせを、すべて試して探す〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

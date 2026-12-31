@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - 演習問題
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -412,4 +412,4 @@ ignorePublish: true
 前回(本編)：スプレッドシートをもっと上手く使えるようになろう！〜第13回：休みの希望を守って、公平に当番を決める〜
 次回(演習)：スプレッドシートをもっと上手く使えるようになろう！〜演習編4：また買った人の数と、祭りの受付〜
 次回(本編)：スプレッドシートをもっと上手く使えるようになろう！〜第14回：計算した結果を、見やすいカレンダーに並べ直す〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
