@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - FILTER
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -427,6 +427,6 @@ flowchart LR
 
 ---
 
-前回：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+前回：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第3回：別の表から料金を探して、予約ごとに計算する〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

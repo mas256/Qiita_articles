@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - ARRAYFORMULA
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -516,4 +516,4 @@ A列が読む人、C列とD列が読んだ人の記録、F列がこれまでに�
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第6回：連番を作って、forのような繰り返しをする〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第8回：期間を1日ずつの行に分けて、日によって違う料金を足す〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

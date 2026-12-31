@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - ARRAYFORMULA
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -515,4 +515,4 @@ A列とB列を入れ替えると、先月はいたのに今月はいない人が
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第2回：今日の予約だけを選んで、着く順に並べる〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第4回：部屋ごとの売上を、1つの数式で合計する〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

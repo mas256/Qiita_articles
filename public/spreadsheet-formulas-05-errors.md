@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - エラー
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -370,4 +370,4 @@ Lv4のように、循環しているセルを参照しているだけのセル�
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第4回：部屋ごとの売上を、1つの数式で合計する〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第6回：連番を作って、forのような繰り返しをする〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
