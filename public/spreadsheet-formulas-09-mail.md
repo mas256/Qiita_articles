@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - 正規表現
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -607,4 +607,4 @@ B列の「部屋」には数式を書いていないので、フロントの人�
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第8回：期間を1日ずつの行に分けて、日によって違う料金を足す〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第10回：続けて空いている期間を探す〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
