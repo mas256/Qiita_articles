@@ -173,6 +173,8 @@ ignorePublish: true
     TOCOL(offsets <= gaps))))
 ```
 
+登録するのは、Lv2の `LAMBDA` の中にある計算だけです。はじめの `LAMBDA(labels, starts, ends,` と、試すために付けた最後の `(A2:A, B2:B, C2:C)` は入れません。
+
 教材には、`U_DAYS` が登録してあります。自分で登録する練習をするときは、`MY_DAYS` のような別の名前にしてください。
 
 頭の `U_` は、user-defined（ユーザーが定義した）の頭文字です。もとからある関数と見分けるために付けました。

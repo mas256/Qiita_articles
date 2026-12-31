@@ -274,7 +274,7 @@ ignorePublish: true
 <details><summary>ヒント3：使う関数</summary>
 
 - 1文字ずつ分ける：`MID` と `SEQUENCE`、並べ替える：`SORT`、つなぐ：`JOIN`
-- 言葉ごとに同じ計算をする：1行分の数式を下へコピーするか、`MAP` で囲む
+- 言葉ごとに同じ計算をする：1行分の数式を下へコピーするか、`MAP`（第11回の6.1）で囲む
 - 2回以上出てくるものを選ぶ：`COUNTIF`、`FILTER`、`UNIQUE`
 
 </details>
@@ -369,7 +369,7 @@ ignorePublish: true
 <details><summary>ヒント3：使う関数</summary>
 
 - 名前と数：`REGEXEXTRACT`。`\D` は数字以外の1文字、`\d` は数字1文字。取り出した数は `VALUE` で数に直す
-- 日ごとの合計：`SUMIFS`。1行分の数式を下へコピーするか、`MAP` で囲む
+- 日ごとの合計：`SUMIFS`。1行分の数式を下へコピーするか、`MAP`（第11回の6.1）で囲む
 
 </details>
 
