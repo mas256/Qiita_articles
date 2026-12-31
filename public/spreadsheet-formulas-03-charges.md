@@ -1,13 +1,13 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第3回：別の表から料金を探して、予約ごとに計算する〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- ARRAYFORMULA
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - ARRAYFORMULA
 private: false
-updated_at: '2026-12-31T15:35:59+09:00'
+updated_at: '2027-01-01T03:47:28+09:00'
 id: e8ddb43a6ea69d39a847
 organization_url_name: null
 slide: false
