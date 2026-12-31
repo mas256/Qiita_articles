@@ -20,7 +20,7 @@ ignorePublish: true
 ## 1. 準備
 
 :::note info
-📊 **この回のスプレッドシート**：[第7回 土曜の夜だけ高い料金](https://docs.google.com/spreadsheets/d/1RRXlzF7gMxZDUuVMFEdP6zA-N0ZmAoZSFMn62S9_jEg/edit?usp=sharing)（[自分のドライブにコピーする](https://docs.google.com/spreadsheets/d/1RRXlzF7gMxZDUuVMFEdP6zA-N0ZmAoZSFMn62S9_jEg/copy)）
+📊 **この回のスプレッドシート**：[第8回 土曜の夜だけ高い料金](https://docs.google.com/spreadsheets/d/1RRXlzF7gMxZDUuVMFEdP6zA-N0ZmAoZSFMn62S9_jEg/edit?usp=sharing)（[自分のドライブにコピーする](https://docs.google.com/spreadsheets/d/1RRXlzF7gMxZDUuVMFEdP6zA-N0ZmAoZSFMn62S9_jEg/copy)）
 表と見出しは入力してあるので、薄い青のセルに数式を書くだけで試せます。緑の「できあがり」の上には、結果が合っているかどうかも表示されます。答えは、「完成_」から始まるシートに入っています。
 :::
 
@@ -163,7 +163,7 @@ flowchart LR
 | 5 | 田中 | 2027/7/5 | 2027/7/6 |
 | 6 | 伊藤 | 2027/7/6 | 2027/7/8 |
 
-佐藤さんの分だけなら、第5回と同じ `SEQUENCE` で並べられます。
+佐藤さんの分だけなら、第6回と同じ `SEQUENCE` で並べられます。
 
 ```text:4章 日付の表!E2
 =SEQUENCE(C2 - B2, 1, B2)
@@ -531,7 +531,7 @@ Lv2の表を作り、縦に並べ直して、余りを除くところまでを1�
 | 料金が、決まった曜日だけ違う | `NETWORKDAYS.INTL` で数える |
 | 日付によって料金が違う | 作業用の表を作る |
 | 予約ごと、日ごと、月ごとなど、いろいろな合計を出したい | 作業用の表を作る |
-| 1日の予約と1年の契約のように、長さが大きく違う | 作業用の表を、`REDUCE` で1件ずつ作る（第11回） |
+| 1日の予約と1年の契約のように、長さが大きく違う | 作業用の表を、`REDUCE` で1件ずつ作る（第12回） |
 
 ## 7. 練習問題
 

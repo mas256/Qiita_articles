@@ -20,7 +20,7 @@ ignorePublish: true
 ## 1. 準備
 
 :::note info
-📊 **この回のスプレッドシート**：[第6回 空いている部屋と日](https://docs.google.com/spreadsheets/d/18gIl-R_ji8H2r5KSHogIfv4Gf8Uj9xTFh1pRcHSkG3A/edit?usp=sharing)（[自分のドライブにコピーする](https://docs.google.com/spreadsheets/d/18gIl-R_ji8H2r5KSHogIfv4Gf8Uj9xTFh1pRcHSkG3A/copy)）
+📊 **この回のスプレッドシート**：[第7回 空いている部屋と日](https://docs.google.com/spreadsheets/d/18gIl-R_ji8H2r5KSHogIfv4Gf8Uj9xTFh1pRcHSkG3A/edit?usp=sharing)（[自分のドライブにコピーする](https://docs.google.com/spreadsheets/d/18gIl-R_ji8H2r5KSHogIfv4Gf8Uj9xTFh1pRcHSkG3A/copy)）
 表と見出しは入力してあるので、薄い青のセルに数式を書くだけで試せます。緑の「できあがり」の上には、結果が合っているかどうかも表示されます。答えは、「完成_」から始まるシートに入っています。
 :::
 
