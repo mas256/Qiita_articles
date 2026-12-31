@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - XLOOKUP
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -469,4 +469,4 @@ F列は `XLOOKUP`、`IF`、`ARRAYFORMULA`、G列は `IF` と `ARRAYFORMULA` で�
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第17回：ボタンを押した時刻や、抽選の結果を残す〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第19回：長くなった数式を、あとから直せるように書き直す〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

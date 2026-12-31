@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - XLOOKUP
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -528,4 +528,4 @@ Googleフォームの回答は、下に書き足されていきます。答え�
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第15回：ほかの人が入力しても、間違いに気づける表を作る〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第17回：ボタンを押した時刻や、抽選の結果を残す〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

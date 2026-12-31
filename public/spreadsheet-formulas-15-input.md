@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - 入力規則
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -508,4 +508,4 @@ flowchart LR
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第14回：計算した結果を、見やすいカレンダーに並べ直す〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第16回：貸し出しの記録から、いまの状態を調べる〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

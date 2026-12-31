@@ -6,12 +6,12 @@ tags:
 - 関数
 - 数式
 - 条件付き書式
-private: true
+private: false
 updated_at: ''
 id: null
 organization_url_name: null
 slide: false
-ignorePublish: true
+ignorePublish: false
 ---
 どうも、Mas256です。
 
@@ -536,4 +536,4 @@ D列の数式は、`MAP` に日付と部屋の2つの範囲を渡して、1行�
 
 前回：スプレッドシートをもっと上手く使えるようになろう！〜第13回：休みの希望を守って、公平に当番を決める〜
 次回：スプレッドシートをもっと上手く使えるようになろう！〜第15回：ほかの人が入力しても、間違いに気づける表を作る〜
-シリーズ一覧：スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
+シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
