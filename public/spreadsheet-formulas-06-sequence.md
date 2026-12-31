@@ -1,17 +1,19 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第6回：連番を作って、forのような繰り返しをする〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- ARRAYFORMULA
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - ARRAYFORMULA
 private: false
-updated_at: '2026-12-31T15:30:19+09:00'
+updated_at: '2026-12-31T15:35:59+09:00'
 id: e0d0f3d21dd731beb8c9
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 どうも、Mas256です。
 

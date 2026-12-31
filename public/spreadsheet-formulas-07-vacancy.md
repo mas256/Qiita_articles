@@ -1,17 +1,19 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第7回：すべての組み合わせを作って、空きを探す〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- ARRAYFORMULA
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - ARRAYFORMULA
 private: false
-updated_at: '2026-12-31T15:30:20+09:00'
+updated_at: '2026-12-31T15:35:59+09:00'
 id: c5696685aa02f3177aa4
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 どうも、Mas256です。
 

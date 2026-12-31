@@ -1,13 +1,13 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第2回：今日の予約だけを選んで、着く順に並べる〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- Filter
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - Filter
 private: false
-updated_at: '2026-12-31T15:34:07+09:00'
+updated_at: '2026-12-31T15:35:59+09:00'
 id: 6bcec6cab98496ca1b7f
 organization_url_name: null
 slide: false

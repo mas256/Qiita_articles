@@ -1,13 +1,13 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第5回：エラーの説明を読んで、直す場所を見つける〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- error
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - error
 private: false
-updated_at: '2026-12-31T15:34:07+09:00'
+updated_at: '2026-12-31T15:35:59+09:00'
 id: 2376f15589e3831e1e9b
 organization_url_name: null
 slide: false
