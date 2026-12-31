@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第7回：すべての組み合わせを作って、空きを探す〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2026-12-31T15:35:59+09:00'
 id: c5696685aa02f3177aa4
@@ -26,7 +26,7 @@ agreed_posting_campaign_term: false
 表と見出しは入力してあるので、薄い青のセルに数式を書くだけで試せます。緑の「できあがり」の上には、結果が合っているかどうかも表示されます。答えは、「完成_」から始まるシートに入っています。
 :::
 
-使うのは、前回と同じ「予約」シートと、第4回でも使った「部屋」シートです。
+使うのは、前回と同じ「予約」シートと、[第4回](https://qiita.com/Mas256/items/ba6a8d1eb6c35d336239)でも使った「部屋」シートです。
 
 **「予約」シート**（1行に1件の予約）
 

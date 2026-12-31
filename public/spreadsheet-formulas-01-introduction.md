@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2026-12-31T15:35:59+09:00'
 id: 3dd7d4820feb61cec96b
@@ -86,7 +86,7 @@ agreed_posting_campaign_term: false
 |---|---|---|---|---|
 | 2 | 今日着くお客さんの一覧<br>★ | 条件に合う行を選んで並べる | `FILTER`、`SORT` | [第2回](https://qiita.com/Mas256/items/6bcec6cab98496ca1b7f) |
 | 3 | 予約ごとの宿泊料金<br>★★ | 別の表から値を探す | `XLOOKUP`、`ARRAYFORMULA` | [第3回](https://qiita.com/Mas256/items/e8ddb43a6ea69d39a847) |
-| 4 | 部屋ごとの売上<br>★ | 「何々ごと」に集計する | `SUMIF`、`QUERY` | 準備中 |
+| 4 | 部屋ごとの売上<br>★ | 「何々ごと」に集計する | `SUMIF`、`QUERY` | [第4回](https://qiita.com/Mas256/items/ba6a8d1eb6c35d336239) |
 | 5 | エラーがいくつも出た予約の表<br>★★ | 説明の文を読んで、原因のセルを見つける | `XLOOKUP`、`FILTER` | [第5回](https://qiita.com/Mas256/items/2376f15589e3831e1e9b) |
 | 6 | 日ごとの着く組の数<br>★ | 番号や日付の一覧を作る | `SEQUENCE`、`COUNTIF` | [第6回](https://qiita.com/Mas256/items/e0d0f3d21dd731beb8c9) |
 | 7 | 空いている部屋と日<br>★★★ | 表に書かれていないものを探す | `TOCOL`、`COUNTIFS` | [第7回](https://qiita.com/Mas256/items/c5696685aa02f3177aa4) |

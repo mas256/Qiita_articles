@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第2回：今日の予約だけを選んで、着く順に並べる〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - Filter
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- Filter
 private: false
 updated_at: '2026-12-31T15:35:59+09:00'
 id: 6bcec6cab98496ca1b7f
@@ -365,7 +365,7 @@ flowchart LR
 | 今だけ、画面の上で絞り込みたい | メニューの「データ」にあるフィルタ（数式は必要ない。同じシートを開いているほかの人の画面も変わるので、自分だけなら「フィルタ表示」） |
 | 決まった条件の行を、いつも別の場所に出しておきたい | `FILTER` と `SORT`（この回） |
 | 1件だけを探して、その行の値を使いたい | `XLOOKUP`（[第3回](https://qiita.com/Mas256/items/e8ddb43a6ea69d39a847)） |
-| 選んだ行を、部屋ごとや月ごとに集計したい | `SUMIF`、`QUERY`（第4回） |
+| 選んだ行を、部屋ごとや月ごとに集計したい | `SUMIF`、`QUERY`（[第4回](https://qiita.com/Mas256/items/ba6a8d1eb6c35d336239)） |
 
 ## 7. 練習問題
 

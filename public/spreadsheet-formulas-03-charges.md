@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第3回：別の表から料金を探して、予約ごとに計算する〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2026-12-31T15:35:59+09:00'
 id: e8ddb43a6ea69d39a847
@@ -516,5 +516,5 @@ A列とB列を入れ替えると、先月はいたのに今月はいない人が
 ---
 
 前回：[スプレッドシートをもっと上手く使えるようになろう！〜第2回：今日の予約だけを選んで、着く順に並べる〜](https://qiita.com/Mas256/items/6bcec6cab98496ca1b7f)
-次回：スプレッドシートをもっと上手く使えるようになろう！〜第4回：部屋ごとの売上を、1つの数式で合計する〜
+次回：[スプレッドシートをもっと上手く使えるようになろう！〜第4回：部屋ごとの売上を、1つの数式で合計する〜](https://qiita.com/Mas256/items/ba6a8d1eb6c35d336239)
 シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
