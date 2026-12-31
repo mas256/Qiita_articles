@@ -20,7 +20,7 @@ ignorePublish: true
 ## 1. 準備
 
 :::note info
-📊 **この回のスプレッドシート**：[第20回 自分の関数](https://docs.google.com/spreadsheets/d/1aL4MXGjesgS31S6uRpYTNMpVOdIgM2XAN6rgZvSFqj0/edit?usp=sharing)（[自分のドライブにコピーする](https://docs.google.com/spreadsheets/d/1aL4MXGjesgS31S6uRpYTNMpVOdIgM2XAN6rgZvSFqj0/copy)）
+📊 **この回のスプレッドシート**：[第20回 自分の関数](https://docs.google.com/spreadsheets/d/1Y49wUxbYjZh0waAHKQHL5DBkNrNHEGccj9V_x89VXK8/edit?usp=sharing)（[自分のドライブにコピーする](https://docs.google.com/spreadsheets/d/1Y49wUxbYjZh0waAHKQHL5DBkNrNHEGccj9V_x89VXK8/copy)）
 表と見出しは入力してあるので、薄い青のセルに数式を書くだけで試せます。緑の「できあがり」の上には、結果が合っているかどうかも表示されます。答えは、「完成_」から始まるシートに入っています。
 :::
 
@@ -262,6 +262,8 @@ ignorePublish: true
 
 名前付き関数は、登録したスプレッドシートの中でしか使えません。ほかのスプレッドシートで使うときは、「データ」→「名前付き関数」→「関数をインポート」で、登録してあるファイルを選び、使いたい関数を取り込みます。
 
+取り込む先に同じ名前の関数があると、「この関数名はすでに使用されています。インポートすると、このシートの既存の関数が上書きされます。」という赤い文字が出ます。そのまま進めると、もとの関数は取り込んだものに置き換わります。残しておきたいときは、その関数のチェックを外してください。
+
 この回の教材から取り込むときは、先に教材を自分のドライブにコピーしておいてください。教材に登録した定義は改行のない1行になっているので、中身は記事のほうで読むのがおすすめです。
 
 **本筋はここまでです。お疲れさまでした！** 次の形を覚えておくと、ほかの計算も同じように関数にできます。
@@ -323,9 +325,9 @@ ignorePublish: true
 =MAKEARRAY(
   ROUNDUP(ROWS(table) / block_rows),
   ROUNDUP(COLUMNS(table) / block_cols),
-  LAMBDA(r, c, LET(
-    above,   (r - 1) * block_rows,
-    before,  (c - 1) * block_cols,
+  LAMBDA(block_r, block_c, LET(
+    above,   (block_r - 1) * block_rows,
+    before,  (block_c - 1) * block_cols,
     row_nos, SEQUENCE(MIN(block_rows, ROWS(table) - above), 1, above + 1),
     col_nos, SEQUENCE(MIN(block_cols, COLUMNS(table) - before), 1, before + 1),
     calc(CHOOSECOLS(CHOOSEROWS(table, row_nos), col_nos)))))
