@@ -1,17 +1,19 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第10回：続けて空いている期間を探す〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- ARRAYFORMULA
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - ARRAYFORMULA
 private: false
-updated_at: ''
-id: null
+updated_at: '2027-01-02T03:52:48+09:00'
+id: 7c2530c6df22e89001cb
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 どうも、Mas256です。
 
