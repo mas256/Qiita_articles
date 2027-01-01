@@ -1,17 +1,19 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第9回：メールの文章を、計算できる表に直す〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- 正規表現
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - 正規表現
 private: false
-updated_at: ''
-id: null
+updated_at: '2027-01-01T21:56:01+09:00'
+id: 7ae782a83aeaf0bffee0
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 どうも、Mas256です。
 
