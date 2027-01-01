@@ -1,13 +1,13 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- ARRAYFORMULA
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - ARRAYFORMULA
 private: false
-updated_at: '2027-01-01T12:48:53+09:00'
+updated_at: '2027-01-01T21:56:22+09:00'
 id: 3dd7d4820feb61cec96b
 organization_url_name: null
 slide: false

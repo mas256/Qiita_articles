@@ -1,13 +1,13 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第8回：期間を1日ずつの行に分けて、日によって違う料金を足す〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- ARRAYFORMULA
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - ARRAYFORMULA
 private: false
-updated_at: '2027-01-01T12:48:25+09:00'
+updated_at: '2027-01-01T21:56:22+09:00'
 id: cd87b8fbe6ae8997bda8
 organization_url_name: null
 slide: false
