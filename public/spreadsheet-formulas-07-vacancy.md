@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第7回：すべての組み合わせを作って、空きを探す〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2027-01-01T03:47:28+09:00'
 id: c5696685aa02f3177aa4
@@ -517,5 +517,5 @@ A列が読む人、C列とD列が読んだ人の記録、F列がこれまでに�
 ---
 
 前回：[スプレッドシートをもっと上手く使えるようになろう！〜第6回：連番を作って、forのような繰り返しをする〜](https://qiita.com/Mas256/items/e0d0f3d21dd731beb8c9)
-次回：スプレッドシートをもっと上手く使えるようになろう！〜第8回：期間を1日ずつの行に分けて、日によって違う料金を足す〜
+次回：[スプレッドシートをもっと上手く使えるようになろう！〜第8回：期間を1日ずつの行に分けて、日によって違う料金を足す〜](https://qiita.com/Mas256/items/cd87b8fbe6ae8997bda8)
 シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
