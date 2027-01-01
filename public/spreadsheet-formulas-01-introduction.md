@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2027-01-01T12:48:53+09:00'
 id: 3dd7d4820feb61cec96b
@@ -91,7 +91,7 @@ agreed_posting_campaign_term: false
 | 6 | 日ごとの着く組の数<br>★ | 番号や日付の一覧を作る | `SEQUENCE`、`COUNTIF` | [第6回](https://qiita.com/Mas256/items/e0d0f3d21dd731beb8c9) |
 | 7 | 空いている部屋と日<br>★★★ | 表に書かれていないものを探す | `TOCOL`、`COUNTIFS` | [第7回](https://qiita.com/Mas256/items/c5696685aa02f3177aa4) |
 | 8 | 土曜の夜だけ高い料金<br>★★★ | 期間を1日ずつに分けて計算する | `SEQUENCE`、`SUMIF` | [第8回](https://qiita.com/Mas256/items/cd87b8fbe6ae8997bda8) |
-| 9 | メールから作った予約の表<br>★★★ | 文章を、計算できる表に直す | `REGEXEXTRACT`、`SPLIT` | 準備中 |
+| 9 | メールから作った予約の表<br>★★★ | 文章を、計算できる表に直す | `REGEXEXTRACT`、`SPLIT` | [第9回](https://qiita.com/Mas256/items/7ae782a83aeaf0bffee0) |
 | 10 | 続けて空いている期間<br>★★★ | 同じ表の、ほかの行と比べる | `COUNTIFS`、`FILTER` | 準備中 |
 | 11 | 現金の残高<br>★★★ | 1行ずつ計算する、上の行の結果を使って計算する | `LAMBDA`、`BYROW`、`SCAN` | 準備中 |
 | 12 | 小計を入れた売上の表<br>★★★★ | 何行になるかわからない表を作る | `REDUCE`、`VSTACK` | 準備中 |

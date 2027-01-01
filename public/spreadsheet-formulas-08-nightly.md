@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第8回：期間を1日ずつの行に分けて、日によって違う料金を足す〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2027-01-01T12:48:25+09:00'
 id: cd87b8fbe6ae8997bda8
@@ -628,5 +628,5 @@ Lv3、Lv4、Lv5と同じ順です。`G2` で工事を1日ずつに分け、`I2` 
 ---
 
 前回：[スプレッドシートをもっと上手く使えるようになろう！〜第7回：すべての組み合わせを作って、空きを探す〜](https://qiita.com/Mas256/items/c5696685aa02f3177aa4)
-次回：スプレッドシートをもっと上手く使えるようになろう！〜第9回：メールの文章を、計算できる表に直す〜
+次回：[スプレッドシートをもっと上手く使えるようになろう！〜第9回：メールの文章を、計算できる表に直す〜](https://qiita.com/Mas256/items/7ae782a83aeaf0bffee0)
 シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)
