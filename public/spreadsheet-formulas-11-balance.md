@@ -1,13 +1,13 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第11回：上の行の結果を使って、残高を計算する〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- lambda
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - lambda
 private: false
-updated_at: '2027-01-02T12:29:01+09:00'
+updated_at: '2027-01-02T20:36:28+09:00'
 id: 61a1e4da627eeeb9399f
 organization_url_name: null
 slide: false
