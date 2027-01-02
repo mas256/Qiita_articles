@@ -1,13 +1,13 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第4回：部屋ごとの売上を、1つの数式で合計する〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- ARRAYFORMULA
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - ARRAYFORMULA
 private: false
-updated_at: '2027-01-01T12:48:53+09:00'
+updated_at: '2027-01-02T12:29:20+09:00'
 id: ba6a8d1eb6c35d336239
 organization_url_name: null
 slide: false
