@@ -1,17 +1,19 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第12回：表を下につないで、小計を入れる〜
 tags:
-- GoogleSpreadSheet
-- spreadsheet
-- 関数
-- 数式
-- lambda
+  - GoogleSpreadSheet
+  - spreadsheet
+  - 関数
+  - 数式
+  - lambda
 private: false
-updated_at: ''
-id: null
+updated_at: '2027-01-02T20:36:06+09:00'
+id: 20b6934d71814077462a
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 どうも、Mas256です。
 
