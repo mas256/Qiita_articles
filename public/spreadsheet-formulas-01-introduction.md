@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2027-01-02T03:53:13+09:00'
 id: 3dd7d4820feb61cec96b
@@ -93,7 +93,7 @@ agreed_posting_campaign_term: false
 | 8 | 土曜の夜だけ高い料金<br>★★★ | 期間を1日ずつに分けて計算する | `SEQUENCE`、`SUMIF` | [第8回](https://qiita.com/Mas256/items/cd87b8fbe6ae8997bda8) |
 | 9 | メールから作った予約の表<br>★★★ | 文章を、計算できる表に直す | `REGEXEXTRACT`、`SPLIT` | [第9回](https://qiita.com/Mas256/items/7ae782a83aeaf0bffee0) |
 | 10 | 続けて空いている期間<br>★★★ | 同じ表の、ほかの行と比べる | `COUNTIFS`、`FILTER` | [第10回](https://qiita.com/Mas256/items/7c2530c6df22e89001cb) |
-| 11 | 現金の残高<br>★★★ | 1行ずつ計算する、上の行の結果を使って計算する | `LAMBDA`、`BYROW`、`SCAN` | 準備中 |
+| 11 | 現金の残高<br>★★★ | 1行ずつ計算する、上の行の結果を使って計算する | `LAMBDA`、`BYROW`、`SCAN` | [第11回](https://qiita.com/Mas256/items/61a1e4da627eeeb9399f) |
 | 12 | 小計を入れた売上の表<br>★★★★ | 何行になるかわからない表を作る | `REDUCE`、`VSTACK` | 準備中 |
 | 13 | 朝食の当番表<br>★★★★★ | 人が決めている順番を数式にする | `REDUCE`、`SORT` | 準備中 |
 | 14 | 空室カレンダー<br>★★★ | 読む人に合わせて並べ直す | `WRAPCOLS`、`BYCOL`、条件付き書式 | 準備中 |

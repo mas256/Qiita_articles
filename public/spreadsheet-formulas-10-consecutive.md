@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第10回：続けて空いている期間を探す〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2027-01-02T03:52:48+09:00'
 id: 7c2530c6df22e89001cb
@@ -526,5 +526,5 @@ C列が0の行を選べば最初の夜、D列が0の行を選べば最後の夜�
 ---
 
 前回：[スプレッドシートをもっと上手く使えるようになろう！〜第9回：メールの文章を、計算できる表に直す〜](https://qiita.com/Mas256/items/7ae782a83aeaf0bffee0)
-次回：スプレッドシートをもっと上手く使えるようになろう！〜第11回：上の行の結果を使って、残高を計算する〜
+次回：[スプレッドシートをもっと上手く使えるようになろう！〜第11回：上の行の結果を使って、残高を計算する〜](https://qiita.com/Mas256/items/61a1e4da627eeeb9399f)
 シリーズ一覧：[スプレッドシートをもっと上手く使えるようになろう！〜第1回：シリーズのはじめに〜](https://qiita.com/Mas256/items/3dd7d4820feb61cec96b)

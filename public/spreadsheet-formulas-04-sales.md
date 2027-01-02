@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第4回：部屋ごとの売上を、1つの数式で合計する〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2027-01-01T12:48:53+09:00'
 id: ba6a8d1eb6c35d336239
@@ -301,7 +301,7 @@ Lv1の数式の `101` を、`A2` から下の範囲に変えて `ARRAYFORMULA` �
 =MAP(A2:A5, LAMBDA(room, MAXIFS(予約!I2:I, 予約!C2:C, room)))
 ```
 
-`MAP` をどんなときに使うのかは、第11回で説明します。
+`MAP` をどんなときに使うのかは、[第11回](https://qiita.com/Mas256/items/61a1e4da627eeeb9399f)で説明します。
 
 ### 6.2 縦に部屋、横に月を並べる
 
