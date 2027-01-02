@@ -1,11 +1,11 @@
 ---
 title: スプレッドシートをもっと上手く使えるようになろう！〜第8回：期間を1日ずつの行に分けて、日によって違う料金を足す〜
 tags:
-  - GoogleSpreadSheet
-  - spreadsheet
-  - 関数
-  - 数式
-  - ARRAYFORMULA
+- GoogleSpreadSheet
+- spreadsheet
+- 関数
+- 数式
+- ARRAYFORMULA
 private: false
 updated_at: '2027-01-01T21:56:22+09:00'
 id: cd87b8fbe6ae8997bda8
@@ -533,7 +533,7 @@ Lv2の表を作り、縦に並べ直して、余りを除くところまでを1�
 | 料金が、決まった曜日だけ違う | `NETWORKDAYS.INTL` で数える |
 | 日付によって料金が違う | 作業用の表を作る |
 | 予約ごと、日ごと、月ごとなど、いろいろな合計を出したい | 作業用の表を作る |
-| 1日の予約と1年の契約のように、長さが大きく違う | 作業用の表を、`REDUCE` で1件ずつ作る（第12回） |
+| 1日の予約と1年の契約のように、長さが大きく違う | 作業用の表を、`REDUCE` で1件ずつ作る（[第12回](https://qiita.com/Mas256/items/20b6934d71814077462a)） |
 
 ## 7. 練習問題
 
